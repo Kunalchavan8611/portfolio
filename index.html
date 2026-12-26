@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kunal, video editor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kunal is a freelance video editor making reels, YouTube videos, promos and motion graphics for founders and brands.">
+<meta name="theme-color" content="#f5f4f6">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="top">
+  <a class="logo" href="#home">Kunal</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a class="hire" href="https://zcal.co/kunal-trivorastudios/discovery" target="_blank" rel="noopener">Work with me</a></nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <!-- Placeholder photo from the Maël Blanc Framer template. Replace with Kunal's own before launch. -->
+    <img class="me" src="photo/placeholder-portrait.webp" alt="" width="2560" height="1928">
+    <div class="title">
+      <h1><span>Kunal</span> <span>Chavan</span></h1>
+      <p class="lede">I edit videos for coaches and founders with 100k+ followers, helping them earn over $100k a month.</p>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="bar"><h2>See my work</h2></div>
+    <div class="carousel" id="short">
+      <div class="reels" role="group" aria-label="Short-form videos">
+        <button type="button" class="round back" aria-label="Previous video">←</button>
+        <button type="button" class="round fwd" aria-label="Next video">→</button>
+      </div>
+      <p class="now" aria-live="polite"><b></b> <span></span></p>
+    </div>
+  </section>
+
+  <section class="band" id="longform">
+    <div class="bar"><h2>Long-form</h2></div>
+    <div class="carousel wide" id="long">
+      <div class="reels" role="group" aria-label="Long-form videos">
+        <button type="button" class="round back" aria-label="Previous video">←</button>
+        <button type="button" class="round fwd" aria-label="Next video">→</button>
+      </div>
+      <p class="now" aria-live="polite"><b></b> <span></span></p>
+    </div>
+  </section>
+
+  <section class="band praise" id="clients">
+    <h2>What clients say about my work</h2>
+    <ul class="pile">
+      <li class="chat"><img src="chats/talented.webp" alt="WhatsApp message: “U r a rock talented man.” Kunal replies: “Thanks.”" width="880" height="600" loading="lazy"></li>
+      <li class="chat"><img src="chats/epic.webp" alt="WhatsApp chat. Kunal: “You bro check this.” Reply: “broo epic”, “wowww”." width="880" height="600" loading="lazy"></li>
+      <li class="chat"><img src="chats/crazy.webp" alt="WhatsApp chat. Kunal sends an edit. Reply: “You always do some crazy shit mannn.”" width="880" height="600" loading="lazy"></li>
+    </ul>
+  </section>
+
+  <section class="talk" id="contact">
+    <a class="btn solid" id="book" href="https://zcal.co/kunal-trivorastudios/discovery" target="_blank" rel="noopener">Work with me</a>
+    <form id="lead" hidden>
+      <h2>Tell me about your video</h2>
+      <label>Name <input id="lead-name" name="name" autocomplete="name" placeholder="Jane Smith" maxlength="100" required></label>
+      <label>Email <input id="lead-email" name="email" type="email" autocomplete="email" placeholder="jane@company.com" maxlength="200" required></label>
+      <label class="wide-row">What kind of video do you need?
+        <select id="lead-type" name="type" required>
+          <option value="">Select…</option>
+          <option>Short-form videos</option>
+          <option>Long-form videos</option>
+          <option>Motion graphics or VSL</option>
+        </select>
+      </label>
+      <fieldset class="wide-row">
+        <legend>What’s your budget range?</legend>
+        <label><input type="radio" id="budget-1" name="budget" value="Under $500" required> Under $500</label>
+        <label><input type="radio" id="budget-2" name="budget" value="$500 to $1,000" required> $500 to $1,000</label>
+        <label><input type="radio" id="budget-3" name="budget" value="$1,000 to $2,000" required> $1,000 to $2,000</label>
+        <label><input type="radio" id="budget-4" name="budget" value="$2,000 to $5,000" required> $2,000 to $5,000</label>
+      </fieldset>
+      <label class="wide-row">Share your vision <textarea id="lead-vision" name="vision" rows="4" maxlength="800" placeholder="What is the video for, and what should it do for you?"></textarea></label>
+      <label class="trap" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+      <a class="btn solid wide-row" id="send" href="#contact" role="button" target="_blank" rel="noopener">Submit</a>
+      <p class="wide-row" id="sent" role="status"></p>
+      <p class="wide-row or">Prefer to talk? <a href="https://zcal.co/kunal-trivorastudios/discovery" target="_blank" rel="noopener">Book a call</a> or <a href="https://wa.me/919373766448" target="_blank" rel="noopener">message me on WhatsApp</a></p>
+    </form>
+  </section>
+</main>
+
+<script src="videos.js"></script>
+<script src="script.js"></script>
+<script src="contact.js"></script>
+<script src="smear.js"></script>
+</body>
+</html>
